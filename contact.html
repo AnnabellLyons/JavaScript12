@@ -1,0 +1,42 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Annabell Lyons</title>
+  <link rel="stylesheet" href="css/my-styles.css">
+</head>
+<body>
+  <header>
+    <h1>Annabell Lyons</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About Me</a>
+      <a href="index.html#designs">Designs</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="box">
+      <h2>Contact</h2>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <label>Name</label>
+        <input type="text" name="name" required>
+        <label>Email</label>
+        <input type="email" name="email" required>
+        <label>Message</label>
+        <textarea name="message" rows="5" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Annabell Lyons</p>
+    <p id="date-time"></p>
+    <script src="date-time.js"></script>
+  </footer>
+</body>
+</html>
